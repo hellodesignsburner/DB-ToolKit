@@ -1,5 +1,14 @@
 [
   {
+    "id": "announcement-new-video-is-out--my1pewsv",
+    "title": "New Video is out!",
+    "body": "@everyone",
+    "url": "https://www.youtube.com/watch?v=J3lGaWa4PV4",
+    "image": "https://img.youtube.com/vi/J3lGaWa4PV4/hqdefault.jpg",
+    "cta": "Watch Video",
+    "date": "2026-12-24"
+  },
+  {
     "id": "welcome-v1",
     "title": "Welcome to DB Toolkit v1.0.0",
     "body": "Join our Discord for free starter packs, update alerts, and bug reports.",
