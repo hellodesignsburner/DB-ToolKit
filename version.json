@@ -4,10 +4,10 @@
   "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
   "releasedAt": "2026-12-28",
   "notes": [
-    "Fixed 'DB Toolkit could not reach the panel backend' on installed builds by shipping clean native UXP scripts (no eval() loader).",
-    "Updated DB+ Toolkit brand icons and panel layout polish.",
-    "Fixed Export Pack fields, calendar date picker, version stepper, and custom/Gumroad key protection.",
-    "Added collapsible group headers and cleaned catalog item names."
+    "Fixed 'DB+ Toolkit could not reach the panel backend' on installed builds with clean native UXP scripts (no eval() loader).",
+    "Rebranded labels across the panel, Settings, Inbox, and Help to DB+ Toolkit V1.0.2.",
+    "Removed the right-click/double-click FREE/PRO toggle from the tier badge.",
+    "Added Settings > System > Uninstall DB+ Toolkit with confirm dialog (packs, themes, and license stay safe)."
   ],
   "remoteFlags": {
     "showStore": true,
@@ -19,23 +19,23 @@
     {
       "tag": "v1.0.2",
       "version": "1.0.2",
-      "name": "DB Toolkit v1.0.2",
+      "name": "DB+ Toolkit V1.0.2",
       "publishedAt": "2026-12-28",
       "prerelease": false,
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.2",
       "notes": [
-        "Fixed 'DB Toolkit could not reach the panel backend' on installed builds by shipping clean native UXP scripts (no eval() loader).",
-        "Updated DB+ Toolkit brand icons and panel layout polish.",
-        "Fixed Export Pack fields, calendar date picker, version stepper, and custom/Gumroad key protection.",
-        "Added collapsible group headers and cleaned catalog item names."
+        "Fixed 'DB+ Toolkit could not reach the panel backend' on installed builds with clean native UXP scripts (no eval() loader).",
+        "Rebranded labels across the panel, Settings, Inbox, and Help to DB+ Toolkit V1.0.2.",
+        "Removed the right-click/double-click FREE/PRO toggle from the tier badge.",
+        "Added Settings > System > Uninstall DB+ Toolkit with confirm dialog (packs, themes, and license stay safe)."
       ],
-      "sha256": "DC9DE0792E28EE2E8B3BD77049503C674DC9142647691AFA39D2D4BCD8C7BD63"
+      "sha256": "07D5BEB4AB9CD768BE9B5584067465E58D2EB5A112C28926583829DDB37C4236"
     },
     {
       "tag": "v1.0.1",
       "version": "1.0.1",
-      "name": "DB Toolkit v1.0.1",
+      "name": "DB+ Toolkit V1.0.1",
       "publishedAt": "2026-12-28",
       "prerelease": false,
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
@@ -45,7 +45,7 @@
     {
       "tag": "v1.0.0",
       "version": "1.0.0",
-      "name": "DB Toolkit v1.0.0",
+      "name": "DB+ Toolkit V1.0.0",
       "publishedAt": "2026-12-24",
       "prerelease": false,
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
@@ -53,5 +53,7 @@
       "notes": "Initial DB Toolkit release\n24 built-in themes + custom theme builder\nEncrypted .db pack import, portable USB support & live Generative Fill"
     }
   ],
-  "sha256": "DC9DE0792E28EE2E8B3BD77049503C674DC9142647691AFA39D2D4BCD8C7BD63"
+  "sha256": "07D5BEB4AB9CD768BE9B5584067465E58D2EB5A112C28926583829DDB37C4236",
+  "popupTitle": "DB+ Toolkit V1.0.2 is here",
+  "popupMessage": "Clean eval-free native build with full DB+ Toolkit branding, Uninstall button, and locked tier badge."
 }
