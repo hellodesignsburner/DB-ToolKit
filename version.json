@@ -4,9 +4,10 @@
   "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
   "releasedAt": "2026-12-28",
   "notes": [
-    "Fixed 'DB Toolkit could not reach the panel backend' on installed builds: the manifest v5 eval permission now sits in requiredPermissions, so the protected native bundle loads.",
-    "Removed the studio right-click FREE/PRO toggle from the tier badge.",
-    "Settings > System > Uninstall DB Toolkit: launches the uninstaller and removes the PS.json registration (packs, themes and license stay safe)."
+    "Fixed 'DB Toolkit could not reach the panel backend' on installed builds by shipping clean native UXP scripts (no eval() loader).",
+    "Updated DB+ Toolkit brand icons and panel layout polish.",
+    "Fixed Export Pack fields, calendar date picker, version stepper, and custom/Gumroad key protection.",
+    "Added collapsible group headers and cleaned catalog item names."
   ],
   "remoteFlags": {
     "showStore": true,
@@ -24,10 +25,12 @@
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.2",
       "notes": [
-        "Fixed 'DB Toolkit could not reach the panel backend' on installed builds: the manifest v5 eval permission now sits in requiredPermissions, so the protected native bundle loads.",
-        "Removed the studio right-click FREE/PRO toggle from the tier badge.",
-        "Settings > System > Uninstall DB Toolkit: launches the uninstaller and removes the PS.json registration (packs, themes and license stay safe)."
-      ]
+        "Fixed 'DB Toolkit could not reach the panel backend' on installed builds by shipping clean native UXP scripts (no eval() loader).",
+        "Updated DB+ Toolkit brand icons and panel layout polish.",
+        "Fixed Export Pack fields, calendar date picker, version stepper, and custom/Gumroad key protection.",
+        "Added collapsible group headers and cleaned catalog item names."
+      ],
+      "sha256": "DC9DE0792E28EE2E8B3BD77049503C674DC9142647691AFA39D2D4BCD8C7BD63"
     },
     {
       "tag": "v1.0.1",
@@ -49,5 +52,6 @@
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
       "notes": "Initial DB Toolkit release\n24 built-in themes + custom theme builder\nEncrypted .db pack import, portable USB support & live Generative Fill"
     }
-  ]
+  ],
+  "sha256": "DC9DE0792E28EE2E8B3BD77049503C674DC9142647691AFA39D2D4BCD8C7BD63"
 }
