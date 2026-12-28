@@ -1,16 +1,15 @@
 [
   {
-    "id": "announcement-new-video-is-out--my1pewsv",
-    "title": "New Video is out!",
-    "body": "@everyone",
-    "url": "https://www.youtube.com/watch?v=J3lGaWa4PV4",
-    "image": "https://img.youtube.com/vi/J3lGaWa4PV4/hqdefault.jpg",
-    "cta": "Watch Video",
-    "date": "2026-12-24"
+    "id": "release-v1-0-2",
+    "title": "DB+ Toolkit V1.0.2 is available",
+    "body": "Fixed 'DB+ Toolkit could not reach the panel backend' on installed builds with clean native UXP scripts (no eval() loader).\nRebranded labels across the panel, Settings, Inbox, and Help to DB+ Toolkit V1.0.2.\nRemoved the right-click/double-click FREE/PRO toggle from the tier badge.\nAdded Settings > System > Uninstall DB+ Toolkit with confirm dialog (packs, themes, and license stay safe).",
+    "url": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.2",
+    "cta": "Get update",
+    "date": "2026-12-28"
   },
   {
     "id": "welcome-v1",
-    "title": "Welcome to DB Toolkit v1.0.0",
+    "title": "Welcome to DB+ Toolkit",
     "body": "Join our Discord for free starter packs, update alerts, and bug reports.",
     "url": "https://discord.com/invite/XwPwMywABz",
     "cta": "Join Discord",
