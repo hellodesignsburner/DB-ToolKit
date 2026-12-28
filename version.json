@@ -1,12 +1,12 @@
 {
-  "latest": "1.0.1",
+  "latest": "1.0.2",
   "minSupported": "1.0.0",
-  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
   "releasedAt": "2026-12-28",
   "notes": [
-    "No bundled pack — installer is now ~4 MB (packs ship separately as .db / Store).",
-    "Panel boots cleanly to \"No pack loaded\" when no pack is installed.",
-    "Fixed installer hanging on a Photoshop-running prompt during silent/updater installs."
+    "Fixed 'DB Toolkit could not reach the panel backend' on installed builds: the manifest v5 eval permission now sits in requiredPermissions, so the protected native bundle loads.",
+    "Removed the studio right-click FREE/PRO toggle from the tier badge.",
+    "Settings > System > Uninstall DB Toolkit: launches the uninstaller and removes the PS.json registration (packs, themes and license stay safe)."
   ],
   "remoteFlags": {
     "showStore": true,
@@ -15,6 +15,20 @@
     "maintenanceBanner": ""
   },
   "releases": [
+    {
+      "tag": "v1.0.2",
+      "version": "1.0.2",
+      "name": "DB Toolkit v1.0.2",
+      "publishedAt": "2026-12-28",
+      "prerelease": false,
+      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
+      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.2",
+      "notes": [
+        "Fixed 'DB Toolkit could not reach the panel backend' on installed builds: the manifest v5 eval permission now sits in requiredPermissions, so the protected native bundle loads.",
+        "Removed the studio right-click FREE/PRO toggle from the tier badge.",
+        "Settings > System > Uninstall DB Toolkit: launches the uninstaller and removes the PS.json registration (packs, themes and license stay safe)."
+      ]
+    },
     {
       "tag": "v1.0.1",
       "version": "1.0.1",
