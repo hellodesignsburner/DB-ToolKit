@@ -1,11 +1,19 @@
 {
-  "latest": "1.0.0",
-  "minSupported": "1.0.0",
-  "downloadUrl": "https://designsburner.com/",
-  "releasedAt": "2026-12-24",
-  "notes": [
-    "Initial DB Toolkit release",
-    "24 built-in themes + 14-color custom theme builder",
-    "Encrypted .db pack import, portable USB support & Discord feedback"
-  ]
+    "latest":  "1.0.0",
+    "minSupported":  "1.0.0",
+    "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
+    "releaseUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
+    "releasedAt":  "2026-12-28",
+    "notes":  [
+                  "First public release of DB Toolkit",
+                  "236 catalog assets (95 editable PSD smart objects, 139 full PNGs)",
+                  "New inbox with pinned notifications",
+                  "Update popup: Cancel / Later / Update now",
+                  "Source-protected installer"
+              ],
+    "popupTitle":  "DB Toolkit 1.0 is live",
+    "popupMessage":  "Fresh public build with the new inbox, update popup and 236 bundled assets.",
+    "popupImage":  "",
+    "popupBadge":  "NEW RELEASE",
+    "mandatory":  false
 }
