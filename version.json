@@ -1,19 +1,39 @@
 {
-    "latest":  "1.0.0",
-    "minSupported":  "1.0.0",
-    "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
-    "releaseUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
-    "releasedAt":  "2026-12-28",
-    "notes":  [
-                  "First public release of DB Toolkit",
-                  "236 catalog assets (95 editable PSD smart objects, 139 full PNGs)",
-                  "New inbox with pinned notifications",
-                  "Update popup: Cancel / Later / Update now",
-                  "Source-protected installer"
-              ],
-    "popupTitle":  "DB Toolkit 1.0 is live",
-    "popupMessage":  "Fresh public build with the new inbox, update popup and 236 bundled assets.",
-    "popupImage":  "",
-    "popupBadge":  "NEW RELEASE",
-    "mandatory":  false
+  "latest": "1.0.1",
+  "minSupported": "1.0.0",
+  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+  "releasedAt": "2026-12-28",
+  "notes": [
+    "No bundled pack — installer is now ~4 MB (packs ship separately as .db / Store).",
+    "Panel boots cleanly to \"No pack loaded\" when no pack is installed.",
+    "Fixed installer hanging on a Photoshop-running prompt during silent/updater installs."
+  ],
+  "remoteFlags": {
+    "showStore": true,
+    "showAnnouncements": true,
+    "showAiTab": true,
+    "maintenanceBanner": ""
+  },
+  "releases": [
+    {
+      "tag": "v1.0.1",
+      "version": "1.0.1",
+      "name": "DB Toolkit v1.0.1",
+      "publishedAt": "2026-12-28",
+      "prerelease": false,
+      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
+      "notes": "No bundled pack — installer is now ~4 MB (packs ship separately as .db / Store).\nPanel boots cleanly to \"No pack loaded\" when no pack is installed.\nFixed installer hanging on a Photoshop-running prompt during silent/updater installs."
+    },
+    {
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "name": "DB Toolkit v1.0.0",
+      "publishedAt": "2026-12-24",
+      "prerelease": false,
+      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
+      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
+      "notes": "Initial DB Toolkit release\n24 built-in themes + custom theme builder\nEncrypted .db pack import, portable USB support & live Generative Fill"
+    }
+  ]
 }
