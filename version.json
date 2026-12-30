@@ -3,7 +3,7 @@
   "minSupported": "1.0.0",
   "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
   "releasedAt": "2026-12-30",
-  "notes": "First public launch of DB+ Toolkit V1.0.0 for Photoshop 2023 (v24.4) \u2013 2027+ (Windows & macOS).",
+  "notes": "First public release of DB+ Toolkit V1.0.0 for Photoshop 2023 (v24.4) \u2013 2027+ on Windows and macOS.",
   "remoteFlags": {
     "showStore": true,
     "showAnnouncements": true,
@@ -12,7 +12,7 @@
   },
   "sha256": "1E88C0F9AFA06488FE0FC48D79244767B9F0758F583D3A89DB5C5A1C95995AE3",
   "popupTitle": "DB+ Toolkit V1.0.0 is live",
-  "popupMessage": "First official release \u2014 fast, privacy-first, Photoshop 2023\u20132027+ compatible, Windows & macOS.",
+  "popupMessage": "First public release \u2014 fast, clean, Photoshop 2023\u20132027+ compatible, Windows & macOS.",
   "releases": [
     {
       "tag": "v1.0.0",
@@ -23,7 +23,7 @@
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
       "sha256": "1E88C0F9AFA06488FE0FC48D79244767B9F0758F583D3A89DB5C5A1C95995AE3",
-      "notes": "First public launch of DB+ Toolkit V1.0.0 \u2014 fast eval-free build, PS 2023\u20132027+ auto-detection, live notifications, privacy-first telemetry, Windows & macOS support."
+      "notes": "First public release of DB+ Toolkit V1.0.0 \u2014 Photoshop 2023\u20132027+ compatibility, Lite Mode, live notifications, Windows & macOS support."
     }
   ]
 }
