@@ -1,59 +1,29 @@
 {
-  "latest": "1.0.2",
+  "latest": "1.0.0",
   "minSupported": "1.0.0",
-  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
-  "releasedAt": "2026-12-28",
-  "notes": [
-    "Fixed 'DB+ Toolkit could not reach the panel backend' on installed builds with clean native UXP scripts (no eval() loader).",
-    "Rebranded labels across the panel, Settings, Inbox, and Help to DB+ Toolkit V1.0.2.",
-    "Removed the right-click/double-click FREE/PRO toggle from the tier badge.",
-    "Added Settings > System > Uninstall DB+ Toolkit with confirm dialog (packs, themes, and license stay safe)."
-  ],
+  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
+  "releasedAt": "2026-12-30",
+  "notes": "First public launch of DB+ Toolkit V1.0.0 for Photoshop 2023 (v24.4) \u2013 2027+ (Windows & macOS).",
   "remoteFlags": {
     "showStore": true,
     "showAnnouncements": true,
     "showAiTab": true,
     "maintenanceBanner": ""
   },
+  "sha256": "ED34ACD12068289778E0C9A0A81C554458110D6B03A05AB2936A147490FC3A73",
+  "popupTitle": "DB+ Toolkit V1.0.0 is live",
+  "popupMessage": "First official release \u2014 fast, privacy-first, Photoshop 2023\u20132027+ compatible, Windows & macOS.",
   "releases": [
-    {
-      "tag": "v1.0.2",
-      "version": "1.0.2",
-      "name": "DB+ Toolkit V1.0.2",
-      "publishedAt": "2026-12-28",
-      "prerelease": false,
-      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.2/DB-Toolkit-Setup-v1.0.2-user.exe",
-      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.2",
-      "notes": [
-        "Fixed 'DB+ Toolkit could not reach the panel backend' on installed builds with clean native UXP scripts (no eval() loader).",
-        "Rebranded labels across the panel, Settings, Inbox, and Help to DB+ Toolkit V1.0.2.",
-        "Removed the right-click/double-click FREE/PRO toggle from the tier badge.",
-        "Added Settings > System > Uninstall DB+ Toolkit with confirm dialog (packs, themes, and license stay safe)."
-      ],
-      "sha256": "07D5BEB4AB9CD768BE9B5584067465E58D2EB5A112C28926583829DDB37C4236"
-    },
-    {
-      "tag": "v1.0.1",
-      "version": "1.0.1",
-      "name": "DB+ Toolkit V1.0.1",
-      "publishedAt": "2026-12-28",
-      "prerelease": false,
-      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
-      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
-      "notes": "No bundled pack — installer is now ~4 MB (packs ship separately as .db / Store).\nPanel boots cleanly to \"No pack loaded\" when no pack is installed.\nFixed installer hanging on a Photoshop-running prompt during silent/updater installs."
-    },
     {
       "tag": "v1.0.0",
       "version": "1.0.0",
       "name": "DB+ Toolkit V1.0.0",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-30",
       "prerelease": false,
-      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
-      "notes": "Initial DB Toolkit release\n24 built-in themes + custom theme builder\nEncrypted .db pack import, portable USB support & live Generative Fill"
+      "sha256": "ED34ACD12068289778E0C9A0A81C554458110D6B03A05AB2936A147490FC3A73",
+      "notes": "First public launch of DB+ Toolkit V1.0.0 \u2014 fast eval-free build, PS 2023\u20132027+ auto-detection, live notifications, privacy-first telemetry, Windows & macOS support."
     }
-  ],
-  "sha256": "07D5BEB4AB9CD768BE9B5584067465E58D2EB5A112C28926583829DDB37C4236",
-  "popupTitle": "DB+ Toolkit V1.0.2 is here",
-  "popupMessage": "Clean eval-free native build with full DB+ Toolkit branding, Uninstall button, and locked tier badge."
+  ]
 }
