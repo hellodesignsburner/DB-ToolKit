@@ -3,7 +3,8 @@
 Fast, clean, freemium asset manager plugin for **Adobe Photoshop 2023 (v24.4) – 2027+**.  
 Import `.db` asset packs, preview and apply assets directly onto your canvas, copy/run AI prompts, and manage updates right inside Photoshop.
 
-> **Free to download & use** on GitHub and Gumroad. Optional **PRO Lifetime** license key (one-time purchase, no subscription) unlocks themes, card editing, and the Pack Creator & Exporter.
+> **Free to download & use** on GitHub and Gumroad. Optional **PRO Lifetime** license key (one-time purchase, no subscription) unlocks themes, card editing, and the Pack Creator & Exporter.  
+> **Docs:** [Changelog](CHANGELOG.md) · [Privacy Policy](PRIVACY.md) · [Security](SECURITY.md) · [Discord](https://discord.com/invite/XwPwMywABz)
 
 ---
 
@@ -33,6 +34,8 @@ Grab the latest verified release from **[Releases → v1.0.0](https://github.com
    - Your packs, themes, favorites, and license key are kept safe during future updates.
 
 ### macOS
+> **Testing note:** The macOS build has **not yet been tested on a physical Mac**. If you test it on macOS, please share feedback in [Issues](https://github.com/hellodesignsburner/DB-ToolKit/issues) or [Discord](https://discord.com/invite/XwPwMywABz)!
+
 - **Option 1 (Easiest):** Double-click `DB-Toolkit-v1.0.0.ccx` → Creative Cloud installs it automatically → restart Photoshop → **Plugins → DB+ Toolkit**.
 - **Option 2 (Backup):** Extract `DB-Toolkit-v1.0.0-mac.zip` → Right-click `Install-Mac.command` → **Open → Open** *(macOS Gatekeeper asks once for unsigned scripts)* → restart Photoshop.
 
