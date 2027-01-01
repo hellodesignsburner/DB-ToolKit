@@ -1,17 +1,35 @@
-# Changelog
+# DB+ Toolkit — Changelog
 
-## [1.0.0] — 2026-12-30
+All notable changes to DB+ Toolkit are documented here.
+Format follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 
-First public release of **DB+ Toolkit** for **Adobe Photoshop 2023 (v24.4) – 2027+**.
+## [v1.0.3] - 2026-12-29
+
+### Changed
+- UXP-safe RC4 code obfuscation (runtime.obf.js + obfuscated WebView app.js, zero eval()). Master Spec upgrades: featureGate.js, Worker-proxied webhookNotifier.js, Mode 3 Batch Random Key Gen (2-500 keys, .txt/.csv, SHA-256 hashes), Mode 2 purchaseUrl, hashed Creator/Promo keys. Added free Lite Mode toggle (Settings > Performance) and solid neutral grey Matte background. Performance optimizations (cached rects, removed duplicate sweeps, 20fps silk cap). Fixed Create Pack / Upgrade / Export typing, duplicate modal guards, and 7 QA bugs.
+
+## [v1.0.2] - 2026-12-28
+
+### Fixed
+- **Panel backend unreachable in installed build.** Manifest v5 requires `allowCodeGenerationFromStrings` inside `requiredPermissions` — the old top-level key was ignored, so the protected native bundle's `eval()` was blocked and the panel could never reach the backend. Permission moved to the right block; native loader now also exposes `require` to the decrypted bundle and surfaces boot errors in the fallback element.
+- **Removed the studio right-click FREE/PRO toggle** from the tier badge — edition changes only through a real license key.
+- Settings → System now has **Uninstall DB+ Toolkit**, which launches the bundled Inno uninstaller (removes files + PS.json registration, keeps packs/settings/licenses).
+
+## [v1.0.1] - 2026-12-28
+
+### Changed
+- **No bundled pack.** The 236-asset Core pack (95 PSDs, 139 PNGs, 234 thumbs) is no longer shipped inside the plugin or installer — packs are delivered separately as `.db` files or through the Store. Installer dropped from ~264 MB to ~2 MB.
+- `catalog.js` / `bridge.js`: an absent `assets/catalog.json` now boots to the panel's "No pack loaded" state instead of failing; installed packs, My Assets, and `.db` imports work exactly as before.
+
+## [v1.0.0] - 2026-12-26
 
 ### Added
-- Fast `.db` pack importing, browsing, search, preview, favorites, and one-click canvas apply.
-- Built-in **Lite Mode** for smooth performance on lower-end PCs.
-- Automatic Photoshop version detection in both Windows and macOS installers.
-- Automatic Generative Fill compatibility: **Generate in PS** works on PS 2024+ and stays disabled on PS 2023 (while *Copy Prompt* works everywhere).
-- In-panel **Updates**, **Inbox** notifications, **Support Info**, and **Feedback** form.
-- Optional one-time **PRO Lifetime** license with themes, card editing, Pack Creator & Exporter, and 2-device activation.
-
-### Testing Notes
-- **Windows:** Tested on Adobe Photoshop 2026.
-- **macOS:** Not yet tested on a physical Mac — please report how it runs via [Issues](https://github.com/hellodesignsburner/DB-ToolKit/issues) or [Discord](https://discord.com/invite/XwPwMywABz).
+- Full Photoshop UXP WebView-only panel (`com.dbtoolkit.pack`) for PS 2026+.
+- Dual layouts: **Glass** (`designcode`) and **Studio v2** (`studio`).
+- 24 built-in themes + 14-color custom theme builder.
+- Encrypted `.db` pack container (`BURNERDB2`: ChaCha20 + HMAC-SHA256) with AtomX-style import/export stage, drag-and-drop install, and custom version bump chips.
+- Live **Generative Fill** integration (`Generate in PS`) via `syntheticFill` (`clio`).
+- Commercial Gumroad + Cloudflare Worker + D1 license verification & Hardware ID seat binding (`https://db-toolkit-license.designsburnerofficial.workers.dev`).
+- Live GitHub Updates, Announcements (YouTube thumbnails), **In-Panel Store** (`FAQ | Updates | Store`), and **Version History / Rollback** tab.
+- **Ctrl+K** Quick Search Palette & Size Presets (`50%`, `75%`, `100%`, `150%`).
+- Professional Inno Setup 6 Windows installer (`installer/DBToolkit.iss`, `tools/build-installer.ps1`) and automated release script (`tools/release.ps1`).
