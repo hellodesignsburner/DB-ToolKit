@@ -3,7 +3,7 @@
   "minSupported": "1.0.0",
   "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
   "releasedAt": "2027-01-01",
-  "notes": "Quick Canvas + Safe Guides (Thumbnail HD, IG Portrait, YT Shorts, Square Post), 30 guided presets + redesigned modal, centered Update popup modal, GPU morphing tab pill & page transitions, saved key recovery with auto-revive on restore, Pause animations toggle, PRO/FREE feedback tagging, natural aspect-ratio images, aligned 24px header/Select pills, and Upgrade modal/Device Manager fixes.",
+  "notes": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes.",
   "remoteFlags": {
     "showStore": true,
     "showAnnouncements": true,
@@ -12,7 +12,7 @@
   },
   "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
   "popupTitle": "DB+ Toolkit V1.0.1 is ready",
-  "popupMessage": "Quick Canvas + safe guides, fluid morphing animations, centered update popups, saved key auto-revive & UI fixes.",
+  "popupMessage": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes.",
   "releases": [
     {
       "tag": "v1.0.1",
@@ -23,7 +23,7 @@
       "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
       "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
       "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
-      "notes": "Quick Canvas + Safe Guides (Thumbnail HD, IG Portrait, YT Shorts, Square Post), 30 guided presets + redesigned modal, centered Update popup modal, GPU morphing tab pill & page transitions, saved key recovery with auto-revive on restore, Pause animations toggle, PRO/FREE feedback tagging, natural aspect-ratio images, aligned 24px header/Select pills, and Upgrade modal/Device Manager fixes."
+      "notes": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes."
     },
     {
       "tag": "v1.0.0",
