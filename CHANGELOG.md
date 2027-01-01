@@ -18,15 +18,14 @@ Format follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 ## [v1.0.1] - 2027-01-01
 
 ## New Features
-- **Quick Canvas + Safe Guides (`+` menu):** 4 one-click guided canvas cards for both Free & PRO users — **Thumbnail HD** (`1920 × 1080 · 16:9`), **IG Portrait** (`1080 × 1350 · 4:5`), **YT Shorts** (`1080 × 1920 · 9:16`), and **Square Post** (`1080 × 1080 · 1:1`). Each creates real Photoshop safe-zone guides automatically.
+- **Quick Canvas + Safe Guides (`+` menu):** 4 one-click guided canvas cards — **Thumbnail HD** (`1920 × 1080 · 16:9`), **IG Portrait** (`1080 × 1350 · 4:5`), **YT Shorts** (`1080 × 1920 · 9:16`), and **Square Post** (`1080 × 1080 · 1:1`). Each creates real Photoshop safe-zone guides automatically.
 - **30 Guided Social Canvas Presets:** Expanded safe-area guides across YouTube, Instagram, TikTok, X, LinkedIn, Facebook, Twitch, and Discord.
 - **Centered Update & Announcement Popup:** Update notifications now open as a clean centered modal with **Update now** and **Later** controls.
-- **Improved License Recovery:** Revoked, suspended, or expired keys stay visible in Settings so restored licenses resume smoothly without losing your setup.
-- **Pause Animations Setting:** New **Pause animations** toggle in **Settings → System** pauses CPU/GPU animations while keeping the full Glass theme intact.
+- **Pause Animations Setting:** New **Pause animations** toggle in **Settings → System** pauses animations while keeping the full Glass theme intact.
 - **Offline Hugeicons Library:** Panel icons are bundled offline and Pack Builder includes icons directly inside exported and imported packs.
 
 ## Bug Fixes
-- **Upgrade Modal Overlap Fixed:** Fixed `STEP 2 · ACTIVATE ONE-TIME KEY` label spacing above the license input and improved Hardware ID fit at `320px`.
+- **Upgrade Modal Spacing Fixed:** Improved label spacing above the input field and cleaner Hardware ID fit at `320px`.
 - **Device Manager Close Button Fixed:** Fixed the circular close button hit area so it closes reliably on every click.
 - **Canvas Presets Glass Backdrop Fixed:** Restored the proper frosted backdrop in Glass mode while keeping flat native styling in Lite Mode.
 - **Lite Mode Light/Lightest Contrast Fixed:** Improved wordmark, link, and background contrast on light Photoshop themes.
@@ -36,7 +35,7 @@ Format follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 - **Fluid Morphing Tab Pill & Page Transitions:** Smooth gliding active pill inside the bottom dock, directional tab transitions, and native modal/overlay animations.
 - **Redesigned Canvas Presets Modal:** Calm muted platform labels, subtle `Guides` pills, circular close button, single-row `BG` segmented control + `Safe guides` toggle, and single-row `W × H · PPI · Create` bar.
 - **Natural Aspect-Ratio Images:** Store previews and announcement banners now render at their natural aspect ratio without cropping.
-- **Header & Pill Alignment:** `PRO`/`FREE` badge, `Packs` capsule, `Select` button, and item count pill are aligned to a uniform `24px` height with centered text.
+- **Header & Pill Alignment:** Topbar badges, `Packs` capsule, `Select` button, and item count pill are aligned to a uniform `24px` height with centered text.
 
 ## [v1.0.0] - 2026-12-26
 
