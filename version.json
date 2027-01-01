@@ -1,19 +1,30 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "minSupported": "1.0.0",
-  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
-  "releasedAt": "2026-12-30",
-  "notes": "First public release of DB+ Toolkit V1.0.0 for Photoshop 2023 (v24.4) \u2013 2027+ on Windows and macOS.",
+  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+  "releasedAt": "2027-01-01",
+  "notes": "Quick Canvas + Safe Guides (Thumbnail HD, IG Portrait, YT Shorts, Square Post), 30 guided presets + redesigned modal, centered Update popup modal, GPU morphing tab pill & page transitions, saved key recovery with auto-revive on restore, Pause animations toggle, PRO/FREE feedback tagging, natural aspect-ratio images, aligned 24px header/Select pills, and Upgrade modal/Device Manager fixes.",
   "remoteFlags": {
     "showStore": true,
     "showAnnouncements": true,
     "showAiTab": true,
     "maintenanceBanner": ""
   },
-  "sha256": "1E88C0F9AFA06488FE0FC48D79244767B9F0758F583D3A89DB5C5A1C95995AE3",
-  "popupTitle": "DB+ Toolkit V1.0.0 is live",
-  "popupMessage": "First public release \u2014 fast, clean, Photoshop 2023\u20132027+ compatible, Windows & macOS.",
+  "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
+  "popupTitle": "DB+ Toolkit V1.0.1 is ready",
+  "popupMessage": "Quick Canvas + safe guides, fluid morphing animations, centered update popups, saved key auto-revive & UI fixes.",
   "releases": [
+    {
+      "tag": "v1.0.1",
+      "version": "1.0.1",
+      "name": "DB+ Toolkit V1.0.1",
+      "publishedAt": "2027-01-01",
+      "prerelease": false,
+      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
+      "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
+      "notes": "Quick Canvas + Safe Guides (Thumbnail HD, IG Portrait, YT Shorts, Square Post), 30 guided presets + redesigned modal, centered Update popup modal, GPU morphing tab pill & page transitions, saved key recovery with auto-revive on restore, Pause animations toggle, PRO/FREE feedback tagging, natural aspect-ratio images, aligned 24px header/Select pills, and Upgrade modal/Device Manager fixes."
+    },
     {
       "tag": "v1.0.0",
       "version": "1.0.0",
