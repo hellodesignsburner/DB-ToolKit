@@ -15,11 +15,28 @@ Format follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 - **Removed the studio right-click FREE/PRO toggle** from the tier badge — edition changes only through a real license key.
 - Settings → System now has **Uninstall DB+ Toolkit**, which launches the bundled Inno uninstaller (removes files + PS.json registration, keeps packs/settings/licenses).
 
-## [v1.0.1] - 2026-12-28
+## [v1.0.1] - 2027-01-01
 
-### Changed
-- **No bundled pack.** The 236-asset Core pack (95 PSDs, 139 PNGs, 234 thumbs) is no longer shipped inside the plugin or installer — packs are delivered separately as `.db` files or through the Store. Installer dropped from ~264 MB to ~2 MB.
-- `catalog.js` / `bridge.js`: an absent `assets/catalog.json` now boots to the panel's "No pack loaded" state instead of failing; installed packs, My Assets, and `.db` imports work exactly as before.
+## New Features
+- **Quick Canvas + Safe Guides (`+` menu):** 4 one-click guided canvas cards for both Free & PRO users — **Thumbnail HD** (`1920 × 1080 · 16:9`), **IG Portrait** (`1080 × 1350 · 4:5`), **YT Shorts** (`1080 × 1920 · 9:16`), and **Square Post** (`1080 × 1080 · 1:1`). Each creates real Photoshop safe-zone guides automatically.
+- **30 Guided Social Canvas Presets:** Expanded safe-area guides across YouTube, Instagram, TikTok, X, LinkedIn, Facebook, Twitch, and Discord.
+- **Centered Update & Announcement Popup:** Update notifications now open as a clean centered modal with **Update now** and **Later** controls.
+- **Improved License Recovery:** Revoked, suspended, or expired keys stay visible in Settings so restored licenses resume smoothly without losing your setup.
+- **Pause Animations Setting:** New **Pause animations** toggle in **Settings → System** pauses CPU/GPU animations while keeping the full Glass theme intact.
+- **Offline Hugeicons Library:** Panel icons are bundled offline and Pack Builder includes icons directly inside exported and imported packs.
+
+## Bug Fixes
+- **Upgrade Modal Overlap Fixed:** Fixed `STEP 2 · ACTIVATE ONE-TIME KEY` label spacing above the license input and improved Hardware ID fit at `320px`.
+- **Device Manager Close Button Fixed:** Fixed the circular close button hit area so it closes reliably on every click.
+- **Canvas Presets Glass Backdrop Fixed:** Restored the proper frosted backdrop in Glass mode while keeping flat native styling in Lite Mode.
+- **Lite Mode Light/Lightest Contrast Fixed:** Improved wordmark, link, and background contrast on light Photoshop themes.
+- **Performance & Leak Fixes:** Added halftone wordmark dot caching, smoother WebGL pacing, listener cleanup, and background poll guards while keeping all visual effects intact.
+
+## UI & Motion Polish
+- **Fluid Morphing Tab Pill & Page Transitions:** Smooth gliding active pill inside the bottom dock, directional tab transitions, and native modal/overlay animations.
+- **Redesigned Canvas Presets Modal:** Calm muted platform labels, subtle `Guides` pills, circular close button, single-row `BG` segmented control + `Safe guides` toggle, and single-row `W × H · PPI · Create` bar.
+- **Natural Aspect-Ratio Images:** Store previews and announcement banners now render at their natural aspect ratio without cropping.
+- **Header & Pill Alignment:** `PRO`/`FREE` badge, `Packs` capsule, `Select` button, and item count pill are aligned to a uniform `24px` height with centered text.
 
 ## [v1.0.0] - 2026-12-26
 
