@@ -1,10 +1,20 @@
 [
   {
+    "id": "release-v1-0-1",
+    "title": "DB+ Toolkit V1.0.1 is live!",
+    "body": "Quick Canvas + safe guides, 30 guided presets, fluid GPU morphing animations, centered update popup modal, saved key auto-revive, Pause animations toggle, PRO/FREE feedback tagging, and UI/contrast fixes.",
+    "kind": "update",
+    "pinned": true,
+    "cta": "View release",
+    "url": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
+    "createdAt": "2027-01-01T08:14:00Z"
+  },
+  {
     "id": "release-v1-0-0",
     "title": "DB+ Toolkit V1.0.0 is live!",
     "body": "First official public launch for Photoshop 2023 (v24.4) \u2013 2027+ on Windows & macOS. Fast, lightweight, privacy-first, and ready for .db asset packs.",
     "kind": "info",
-    "pinned": true,
+    "pinned": false,
     "cta": "View release",
     "url": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
     "createdAt": "2026-12-30T12:00:00Z"
