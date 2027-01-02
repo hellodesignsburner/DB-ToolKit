@@ -59,9 +59,9 @@ Grab the latest build from **[GitHub Releases](https://github.com/hellodesignsbu
 
 | Platform | File | Notes |
 | :--- | :--- | :--- |
-| **Windows** | `DB-Toolkit-Setup-v1.0.2-user.exe` | One-step installer, no admin rights needed |
-| **Windows / macOS** | `DB-Toolkit-v1.0.2.ccx` | Install via Adobe Creative Cloud |
-| **macOS** | `DB-Toolkit-v1.0.2-mac.zip` | Backup install scripts |
+| **Windows** | `DB-Toolkit-Setup-Vx.x.x-user.exe` | One-step installer, no admin rights needed |
+| **Windows / macOS** | `DB-Toolkit-Vx.x.x.ccx` | Install via Adobe Creative Cloud |
+| **macOS** | `DB-Toolkit-Vx.x.x-mac.zip` | Backup install scripts |
 | **Checksums** | `SHA256.txt` | Verify file integrity |
 
 <details>
