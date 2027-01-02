@@ -1,40 +1,60 @@
 {
-  "latest": "1.0.1",
-  "minSupported": "1.0.0",
-  "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
-  "releasedAt": "2027-01-01",
-  "notes": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes.",
-  "remoteFlags": {
-    "showStore": true,
-    "showAnnouncements": true,
-    "showAiTab": true,
-    "maintenanceBanner": ""
-  },
-  "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
-  "popupTitle": "DB+ Toolkit V1.0.1 is ready",
-  "popupMessage": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes.",
-  "releases": [
-    {
-      "tag": "v1.0.1",
-      "version": "1.0.1",
-      "name": "DB+ Toolkit V1.0.1",
-      "publishedAt": "2027-01-01",
-      "prerelease": false,
-      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
-      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
-      "sha256": "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
-      "notes": "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill & page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes."
-    },
-    {
-      "tag": "v1.0.0",
-      "version": "1.0.0",
-      "name": "DB+ Toolkit V1.0.0",
-      "publishedAt": "2026-12-30",
-      "prerelease": false,
-      "downloadUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
-      "htmlUrl": "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
-      "sha256": "1E88C0F9AFA06488FE0FC48D79244767B9F0758F583D3A89DB5C5A1C95995AE3",
-      "notes": "First public release of DB+ Toolkit V1.0.0 \u2014 Photoshop 2023\u20132027+ compatibility, Lite Mode, live notifications, Windows & macOS support."
-    }
-  ]
+    "latest":  "1.0.3",
+    "minSupported":  "1.0.0",
+    "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.3/DB-Toolkit-Setup-v1.0.3-user.exe",
+    "releasedAt":  "2027-01-02",
+    "notes":  [
+                  "New Print \u0026 Poster presets (Movie Poster, A3/A4/A5, US Letter, Business Card, Vinyl Cover)",
+                  "New Artboard toggle inside Canvas Presets (default off)",
+                  "Synced Safe guides / No guides toggle with live preview frames",
+                  "Redesigned equal-width Canvas Presets grid \u0026 cleaner YouTube Thumbnail guides",
+                  "Persistent style previews across Photoshop restarts with smooth edge feathering",
+                  "Improved Lite Mode color contrast and cleaner sheet/menu buttons"
+              ],
+    "remoteFlags":  {
+                        "showStore":  true,
+                        "showAnnouncements":  true,
+                        "showAiTab":  true,
+                        "maintenanceBanner":  ""
+                    },
+    "sha256":  "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
+    "popupTitle":  "DB+ Toolkit v1.0.3",
+    "popupMessage":  "Print \u0026 poster presets, Artboard toggle, redesigned Canvas Presets, persistent smooth style previews, and Lite Mode polish.",
+    "releases":  [
+                     {
+                         "id":  "v1.0.3",
+                         "tag":  "v1.0.3",
+                         "version":  "1.0.3",
+                         "name":  "DB+ Toolkit v1.0.3",
+                         "publishedAt":  "2027-01-02",
+                         "prerelease":  false,
+                         "htmlUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.3",
+                         "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.3/DB-Toolkit-Setup-v1.0.3-user.exe",
+                         "assetName":  "DB-Toolkit-Setup-v1.0.3-user.exe",
+                         "assetSize":  3625409,
+                         "notes":  "New Print \u0026 Poster presets (Movie Poster, A3/A4/A5, US Letter, Business Card, Vinyl Cover)\n- New Artboard toggle inside Canvas Presets (default off)\n- Synced Safe guides / No guides toggle with live preview frames\n- Redesigned equal-width Canvas Presets grid \u0026 cleaner YouTube Thumbnail guides\n- Persistent style previews across Photoshop restarts with smooth edge feathering\n- Improved Lite Mode color contrast and cleaner sheet/menu buttons"
+                     },
+                     {
+                         "tag":  "v1.0.1",
+                         "version":  "1.0.1",
+                         "name":  "DB+ Toolkit V1.0.1",
+                         "publishedAt":  "2027-01-01",
+                         "prerelease":  false,
+                         "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.1/DB-Toolkit-Setup-v1.0.1-user.exe",
+                         "htmlUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.1",
+                         "sha256":  "23113EA55D1E8CC1D157FBD771FAC5D39ABCE84DA4D7EFC015CBC2C7D6395F7E",
+                         "notes":  "Quick Canvas + safe guides, 30 guided social presets, fluid morphing tab pill \u0026 page transitions, centered update popup, Pause animations toggle, natural aspect-ratio images, and UI/performance fixes."
+                     },
+                     {
+                         "tag":  "v1.0.0",
+                         "version":  "1.0.0",
+                         "name":  "DB+ Toolkit V1.0.0",
+                         "publishedAt":  "2026-12-30",
+                         "prerelease":  false,
+                         "downloadUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/download/v1.0.0/DB-Toolkit-Setup-v1.0.0-user.exe",
+                         "htmlUrl":  "https://github.com/hellodesignsburner/DB-ToolKit/releases/tag/v1.0.0",
+                         "sha256":  "1E88C0F9AFA06488FE0FC48D79244767B9F0758F583D3A89DB5C5A1C95995AE3",
+                         "notes":  "First public release of DB+ Toolkit V1.0.0 — Photoshop 2023–2027+ compatibility, Lite Mode, live notifications, Windows \u0026 macOS support."
+                     }
+                 ]
 }
