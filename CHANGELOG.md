@@ -1,5 +1,19 @@
 # DB+ Toolkit — Changelog
 
+## v1.0.3 (2027-01-02)
+
+### New Features
+- **Print & Poster Presets:** Added a new **Print** category inside **Social & print presets** with real print dimensions & safe margins (**Movie Poster 27×40″**, **24×36″**, **18×24″**, **A3/A4/A5**, **US Letter Flyer**, **Business Card**, and **Album / Vinyl Cover**).
+- **Artboard Toggle:** Added an **Artboard** toggle (default off) inside **Canvas Presets** to create any social, print, or custom document directly as a Photoshop Artboard.
+- **Synced Safe Guides Toggle:** One clean **Safe guides / No guides** toggle in both the Quick Canvas menu and **Canvas Presets** modal updates all mini preview frames live and persists your preference.
+
+### Improvements & Fixes
+- **Canvas Presets Redesign:** Locked equal 2-column grid with uniform card heights, zero overflow, and a compact custom size bar.
+- **Cleaner YouTube Thumbnail Guides:** Removed extra full-width timestamp guide lines on Thumbnail (1280×720) and Thumbnail HD (1920×1080) for clean 5% safe margins.
+- **Persistent Style Previews:** Saved style previews now load instantly after restarting Photoshop/PC with a safe canvas fallback.
+- **Smooth Style Preview Edges:** Added clean edge feathering on real transparent style previews and fixed fallback shape gradient rendering.
+- **Lite Mode Color Harmony:** Refined Quick Canvas and **Canvas Presets** colors and contrast to match native Photoshop dark and light themes.
+- **Cleaner Sheet & Menu Buttons:** Replaced clipped ... labels with crisp equal-width **Rename**, **Group**, **Category**, and **Delete** buttons.
 All notable changes to DB+ Toolkit are documented here.
 Format follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.PATCH`.
 
